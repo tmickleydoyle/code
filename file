@@ -1,0 +1,3 @@
+# reassing print to output
+output = print
+output('hello')
